@@ -323,6 +323,7 @@ const option3 = {
         },
     ],
 };
+
 myChart3.setOption(option3);
 
 // ====== MAKE CHART RESPONSIVE ======
